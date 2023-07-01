@@ -24,3 +24,8 @@ I invoke Java class inheritance a couple of ways in this test suite:
 
 1. To do a bunch of setup in my BaseTest class and pass it down to all the children
 2. To pass specific tests from a parent test class to a child, so that I can do the same tests against different parts of the site
+
+## My ability to write documentation
+Last but not least, in addition to being an SDET, I'm also a writer. You might think that the ability to write is not necessarily part of being an SDET--but I counter that the ability to actually document and explain your work is *critical*. Particularly if your project is specifically intended to be a demo project that highlights your skillset.
+
+Yes, I know, if you write your code well enough anybody should be able to read it and be able to grasp what you're doing. But what you put directly into the code doesn't tell the reader about what decisions you made about your class structure, about why you used this framework instead of that framework, what problems you ran into as part of the project, what they have to do if they want to run your code as well, etc.
