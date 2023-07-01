@@ -4,3 +4,4 @@ Topics I'm covering on this wiki are as follows:
 
 * [[Demonstration goals]]
 * [[Maven dependencies]]
+* [[Why Selenide?]]
