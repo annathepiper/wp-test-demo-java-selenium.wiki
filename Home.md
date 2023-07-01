@@ -3,3 +3,4 @@ Welcome to the wiki for the Java and Selenium edition of my Wordpress Test Demo 
 Topics I'm covering on this wiki are as follows:
 
 * [[Demonstration goals]]
+* [[Maven dependencies]]
