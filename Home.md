@@ -7,5 +7,6 @@ Topics I'm covering on this wiki are as follows:
 * [[Maven dependencies]]
 * [[Reference links]]
 * [[Running the code yourself]]
+    * [[How to set what browser to test against in IntelliJ]]
 * [[Selenium dependencies]]
 * [[Why Selenide?]]
