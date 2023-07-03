@@ -31,3 +31,8 @@ Look for the JDK Settings tab in your TestNG configuration, and specifically, th
 
 Here's a screenshot example of what this looks like on my system.
 
+![Screenshot of example TestNG config](https://github.com/annathepiper/wp-test-demo-java-selenium/blob/main/screenshots/testng-config-example.png)
+
+Note that my screenshot here shows three configs on the left, each one named to indicate which browser it's talking to. Also note the "Allow multiple instances" checkbox at the upper right part of the screenshot.
+
+My three configs in IntelliJ each set the browser variable as described above, and each one has Allow multiple instances checked. This lets me run all three configurations simultaneously in IntelliJ, and use all three nodes on my Selenium grid.
