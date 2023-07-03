@@ -45,5 +45,7 @@ Pull my project into your IntelliJ. The provided IML file should be helpful with
 ## 7. Create a TestNG configuration you can use to run the test cases
 You'll want to use the provided testng.xml file to create a configuration you can use to run the test cases. It's a suite file, so choose "Suite" in the configuration settings. All other settings can remain as default.
 
+See [[How to set what browser to test against in IntelliJ]] for additional info on how to specify your target browser.
+
 ## 8. You're done.
 You should now be ready to run.
