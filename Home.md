@@ -4,9 +4,10 @@ Topics I'm covering on this wiki are as follows:
 
 * [[Demonstration goals]]
 * [[Last known testing status]]
-* [[Maven dependencies]]
-* [[Reference links]]
+* [[Why Selenide?]]
+* Dependencies
+    * [[Maven dependencies]]
+    * [[Selenium dependencies]]
 * [[Running the code yourself]]
     * [[How to set what browser to test against in IntelliJ]]
-* [[Selenium dependencies]]
-* [[Why Selenide?]]
+* [[Reference links]]
