@@ -31,7 +31,7 @@ Look for the JDK Settings tab in your TestNG configuration, and specifically, th
 
 Here's a screenshot example of what this looks like on my system.
 
-![Screenshot of example TestNG config](https://github.com/annathepiper/wp-test-demo-java-selenium/blob/main/screenshots/testng-config-example.png)
+    ![Screenshot of example TestNG config](https://github.com/annathepiper/wp-test-demo-java-selenium/blob/main/screenshots/testng-config-example.png)
 
 Note that my screenshot here shows three configs on the left, each one named to indicate which browser it's talking to. Also note the "Allow multiple instances" checkbox at the upper right part of the screenshot.
 
