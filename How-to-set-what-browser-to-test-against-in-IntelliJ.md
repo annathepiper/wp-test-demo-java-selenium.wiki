@@ -12,8 +12,10 @@ If you're using my Selenium grid, you should have containers for Chrome, Firefox
 ## Use your own Selenium grid
 If you're using your own Selenium grid, you can change my line to reflect whatever browser you want from your own grid.
 
-## Install ChromeDriver
-If you want to automate against Chrome and you're not using either my Selenium grid or your own, it's not adequate to have the actual Chrome browser installed on your system. Google doesn't let automation hit that browser by default. You have to have ChromeDriver.
+## Using your own Selenium without a grid
+This section is if you're not wanting to test against a grid but you still have a local Selenium install.
+### Install ChromeDriver
+If you want to automate against Chrome, it's not adequate to have the actual Chrome browser installed on your system. Google doesn't let automation hit that browser by default. You have to have ChromeDriver.
 
 You can download a current version of ChromeDriver [at the ChromeDriver downloads page](https://chromedriver.chromium.org/downloads).
 
