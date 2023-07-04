@@ -4,16 +4,9 @@ By default, my BaseTest class is checking to see if there's a system property va
 
 `browser = (System.getProperty("browser") != null) ? System.getProperty("browser") : "chrome";`
 
-Now obviously, if you don't have Chromedriver on your system, or if you're not running my Selenium grid, this won't work. So here are your options. Pick whichever option below works best for you.
+The beauty about running Selenide here is, even if you haven't installed ChromeDriver, *you do not have to care*. So here are your options if you'd like to test against something besides Chrome.
 
-## Install ChromeDriver
-If you want to automate against Chrome (and you are explicitly not using a Selenium grid, either mine or your own), it's not adequate to have the actual Chrome browser installed on your system. Google doesn't let automation hit that browser by default. You have to have ChromeDriver.
-
-You can download a current version of ChromeDriver [at the ChromeDriver downloads page](https://chromedriver.chromium.org/downloads).
-
-## Change that line in BaseTest to a browser you have on your system
-If you want to use a different browser on your system instead of Chrome, you can change that line in BaseTest. 
-
+## Change that line in BaseTest to something else
 If you want it to default to Firefox, edit the end of the line to say "firefox" instead of "chrome". Note the lower case f. You want to say "firefox", not "Firefox".
 
 If you want it to default to Edge, edit the end of the line to say "MicrosoftEdge". Again, note the capitalization here. That's important. 
