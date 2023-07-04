@@ -7,7 +7,7 @@ By default, my BaseTest class is checking to see if there's a system property va
 Now obviously, if you don't have Chromedriver on your system, or if you're not running my Selenium grid, this won't work. So here are your options. Pick whichever option below works best for you.
 
 ## Install ChromeDriver
-If you want to automate against Chrome, it's not adequate to have the actual Chrome browser installed on your system. Google doesn't let automation hit that browser by default. You have to have ChromeDriver.
+If you want to automate against Chrome (and you are explicitly not using a Selenium grid, either mine or your own), it's not adequate to have the actual Chrome browser installed on your system. Google doesn't let automation hit that browser by default. You have to have ChromeDriver.
 
 You can download a current version of ChromeDriver [at the ChromeDriver downloads page](https://chromedriver.chromium.org/downloads).
 
