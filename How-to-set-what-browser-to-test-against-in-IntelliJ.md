@@ -14,6 +14,13 @@ If you're using your own Selenium grid, you can change my line to reflect whatev
 
 ## Using your own Selenium without a grid
 This section is if you're not wanting to test against a grid but you still have a local Selenium install.
+### Unset Selenide.remote
+My code explicitly sets a remote/grid locale for Selenium, so if you have a local Selenium install without a grid, you should unset the remote value. It's in BaseTest and the line looks like this:
+
+`remote = rb.getString("seleniumHost");`
+
+Comment this out if you don't want it.
+
 ### Install ChromeDriver
 If you want to automate against Chrome, it's not adequate to have the actual Chrome browser installed on your system. Google doesn't let automation hit that browser by default. You have to have ChromeDriver.
 
